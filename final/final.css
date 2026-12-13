@@ -13,18 +13,29 @@
 	font-size: 50px;
 	text-align: center;
 	font-family: 'Georgia', serif;
-	background-color: #9D79BC; 
+	background-color: #3182bd; 
 	color:white;
+	padding:2px;
+}
+
+
+.image {
+	height: auto;
+	font-weight: bold;
+	font-size: 15px;
+	text-align: center;
+	font-family: 'Georgia', serif;
+	
 }
 h1 {
 	font-size: 60px;
-	font-family: "Rubik Dirt", system-ui;
+	font-family: "Calvino Regular", system-ui;
 
 }
 
 h2 {
 	font-size: 40px;
-	font-family: 'Georgia', serif;
+	font-family: 'Calvino Regular', system-ui;
 
 }
 
@@ -52,10 +63,10 @@ p {
 }
 
 img {
-	float: right;
- 	margin-left: 5%;
- 	margin-right: 5%;
- 	
+  max-width: 100%;
+  height: auto;
+  display: block; /* Removes extra space below the image */
+  margin-inline: auto;
 }
 
 #button {
@@ -86,4 +97,13 @@ img {
 	font-size: 20px;
 	margin-bottom: 0;
 	font-family: Times New Roman;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* Removes extra space below the image */
+}
+
+
 }
